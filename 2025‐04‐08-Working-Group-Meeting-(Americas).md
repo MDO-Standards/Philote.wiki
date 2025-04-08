@@ -50,4 +50,7 @@ Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meet
 
 - aerostructural wing
 - small, notional UAS to demonstrate DOE, optimization
-- 
+
+
+# Future Meetings
+Joerg Gablonsky presentation on NASA contract, MDO tools (standard evaluator) (June)
