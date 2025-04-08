@@ -53,6 +53,7 @@ Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meet
 
 
 # Future Meetings
-Joerg Gablonsky presentation on NASA contract, MDO tools (standard evaluator) (June)
-ESAVE (non-ITAR, past SciTech)
-EXPEDITE (non-ITAR, past SciTech)
+- Joerg Gablonsky presentation on NASA contract, MDO tools (standard evaluator) (June)
+- ESAVE (non-ITAR, past SciTech) Northrop and Lockheed
+- OPTIMUS (non-ITAR, past SciTech) Boeing
+- EXPEDITE (non-ITAR, past SciTech) Lockheed
