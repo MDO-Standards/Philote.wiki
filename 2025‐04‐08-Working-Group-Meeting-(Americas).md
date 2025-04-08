@@ -1,3 +1,5 @@
+Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meetings will be held every second Tuesday of a month.
+
 # Agenda
 
 - Reintroduction (as necessary)
