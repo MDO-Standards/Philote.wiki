@@ -28,6 +28,12 @@ Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meet
 - Capturing these use cases will require sharing of (general) ways analyses are called in Digital Engineering/MDO workflows.
 
 
+- Kevin Jacobsen (NASA) may have some use cases that would be useful.
+   - mphys, aerostructural wing optimization
+- relevant industry context (Tony will look into what they can provide)
+
+
+
 ## Required Features
 
 - Protocol/binding features will mostly be driven by use cases.
@@ -41,3 +47,7 @@ Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meet
 
 - It may be helpful to provide several benchmark/sample problems, varying in complexity.
 - Such problems will aid adoption, but also test existing feature sets and whether they fulfill larger MDO needs.
+
+- aerostructural wing
+- small, notional UAS to demonstrate DOE, optimization
+- 
