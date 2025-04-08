@@ -8,6 +8,12 @@ Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meet
 
 # Group Workflow
 
+## Proposed Workflow
+
+- Github repository used for code/protocol changes
+    - protocol in this repository
+    - bindings in their respective repositories
+
 # Near-Term Priorities
 
 ## Identifying Use Cases
