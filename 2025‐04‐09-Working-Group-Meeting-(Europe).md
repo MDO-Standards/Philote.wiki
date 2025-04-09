@@ -54,6 +54,7 @@ Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on me
 
 - It may be helpful to provide several benchmark/sample problems, varying in complexity.
 - Such problems will aid adoption, but also test existing feature sets and whether they fulfill larger MDO needs.
+- Samples should demonstrate interoperability with other frameworks, otherwise this work might imply that this is an OpenMDAO centric effort.
 
 
 ## Documentation
