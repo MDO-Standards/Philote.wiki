@@ -50,8 +50,15 @@ Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on me
     - Potential asynchronous API
     - Support of stateless servers (this point will probably require a longer conversation).
 
-# Proposing Benchmarks/Sample Problems
+## Proposing Benchmarks/Sample Problems
 
 - It may be helpful to provide several benchmark/sample problems, varying in complexity.
 - Such problems will aid adoption, but also test existing feature sets and whether they fulfill larger MDO needs.
 
+
+## Documentation
+
+- improve documentation
+- behavioral documentation
+- "computer science" perspective
+- how we fulfill the needs of the MDO community
