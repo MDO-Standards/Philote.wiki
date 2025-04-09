@@ -1,5 +1,18 @@
 Meeting scheduled for Tuesday, April 8, 2025 1600 EDT, via Teams. Follow on meetings will be held every second Tuesday of a month.
 
+# Attendance
+- Chris Lupp (AFRL)
+- Peter Rohl (General Atomics)
+- Tony De La Garza (Lockheed Martin)
+- Darcy Allison (Anduril)
+- Sean Wakayama (Boeing)
+- Kentaro Sugiyama (Northrop Grumman)
+- Madeline Miller (UDRI/AFRL/CREATE-AV ADAPT)
+- Joerg Gablonsky (Boeing)
+- Eliot Arestin-Hariton (NASA)
+- Juan Montorro (Lockheed Martin)
+
+
 # Agenda
 
 - Reintroduction (as necessary)
