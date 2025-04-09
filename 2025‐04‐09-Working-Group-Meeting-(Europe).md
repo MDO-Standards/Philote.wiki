@@ -2,7 +2,10 @@ Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on me
 
 # Attendance
 - Chris Lupp (AFRL)
-- 
+- Ranald Engelbeck (Boeing)
+- Alex Carrere (Boeing)
+- Francois Gallard (IRT Saint Exupéry)
+- Anne Gazaix (IRT Saint Exupéry)
 
 
 # Agenda
@@ -64,7 +67,9 @@ Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on me
 - "computer science" perspective
 - how we fulfill the needs of the MDO community
 
+
 # Future Work
 
 - involve commercial MDO vendors
-- analysis tool vendors
+- involve analysis tool vendors
+- IRT use case presentation?
