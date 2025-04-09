@@ -73,3 +73,4 @@ Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on me
 - involve commercial MDO vendors
 - involve analysis tool vendors
 - IRT use case presentation?
+- expand to multiple protocols (depending on use case requirements)
