@@ -1,4 +1,4 @@
-Welcome to the Philote-MDO wiki!
+Welcome to the MDO standards wiki!
 
 
 # Meetings
