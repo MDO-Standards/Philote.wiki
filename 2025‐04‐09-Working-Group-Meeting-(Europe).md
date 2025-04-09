@@ -1,4 +1,4 @@
-Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on meetings will be held every second Wednesday of a month.
+Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on meetings will be held every second Wednesday of the month.
 
 # Attendance
 - Chris Lupp (AFRL)
