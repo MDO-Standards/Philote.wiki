@@ -62,3 +62,7 @@ Meeting scheduled for Wednesday, April 9, 2025 1000 EDT, via Teams. Follow-on me
 - behavioral documentation
 - "computer science" perspective
 - how we fulfill the needs of the MDO community
+
+# Future Work
+
+- involve commercial MDO vendors
