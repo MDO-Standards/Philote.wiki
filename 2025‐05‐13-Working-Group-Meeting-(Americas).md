@@ -28,3 +28,7 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 # Collecting Requirements
 
 - Based on the use cases, what requirements on an interface do you/your organization have?
+
+# To Do
+
+- reach out to framework/analysis vendors to participate in working group.
