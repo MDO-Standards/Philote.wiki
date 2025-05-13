@@ -15,7 +15,7 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 
 # Agenda
 
-- Renamed repository
+- Renamed group, rename remotes if you have them (git, etc.).
 - Philote overview presentation
 - Collecting use cases
 - Collecting requirements
