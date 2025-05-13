@@ -23,6 +23,20 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 # Collecting Use Cases
 
 - Homework: consider what constitutes a (or multiple) relevant use cases for your organization.
+- Table:
+    - latency "pain limit", percentage of analysis
+    - variable (inputs, responses, options) size: scalars, vectors, and if vectors, what is typical in size
+    - variable types: floating point/integer/etc.
+    - information passing: memory-based/file-based/network-based
+    - analysis times
+    - metadata: are units provided/required? conversion? other types?
+    - what protocols do you use (if any)?
+    - do you have geographically distributed use cases?
+    - rate how important a standardized interface is to you/your org?
+    - would a standard interface help transition tools to your org?
+    - what programming language are your analyses written in?
+    - what operating systems are your analyses deployed on?
+    - what is the most important feature/quantity in this list?
 
 
 # Collecting Requirements
