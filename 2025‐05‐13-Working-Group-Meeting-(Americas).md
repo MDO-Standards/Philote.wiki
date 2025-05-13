@@ -4,17 +4,18 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 - Chris Lupp (AFRL)
 - Peter Rohl (General Atomics)
 - Tony De La Garza (Lockheed Martin)
-- Darcy Allison (Anduril)
+<- Darcy Allison (Anduril)
 - Sean Wakayama (Boeing)
-- Kentaro Sugiyama (Northrop Grumman)
-- Madeline Miller (UDRI/AFRL/CREATE-AV ADAPT)
-- Joerg Gablonsky (Boeing)
-- Eliot Arestin-Hariton (NASA)
-- Juan Montorro (Lockheed Martin)
+<- Kentaro Sugiyama (Northrop Grumman)
+- A. J. Field (CREATE-AV ADAPT)
+<- Joerg Gablonsky (Boeing)
+<- Eliot Arestin-Hariton (NASA)
+<- Juan Montorro (Lockheed Martin)
 
 
 # Agenda
 
+- Renamed repository
 - Philote overview presentation
 - Collecting use cases
 - Collecting requirements
