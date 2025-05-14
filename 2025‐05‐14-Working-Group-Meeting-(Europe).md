@@ -3,7 +3,10 @@ Meeting scheduled for Tuesday, May 14, 2025 1000 EDT, via Teams.
 # Attendance
 - Chris Lupp (AFRL)
 - Jason Kao (AFRL
-
+- François Gallard (IRT Saint Exupéry)
+- Alex Carrere (Boeing)
+- Jean-Christophe Giret (IRT Saint Exupéry)
+- Anne Gazaix (IRT Saint Exupéry)
 
 # Agenda
 
