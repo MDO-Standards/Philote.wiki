@@ -1,4 +1,4 @@
-Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
+Meeting scheduled for Tuesday, May 14, 2025 1000 EDT, via Teams.
 
 # Attendance
 - Chris Lupp (AFRL)
