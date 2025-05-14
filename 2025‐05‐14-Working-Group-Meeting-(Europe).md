@@ -12,7 +12,10 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 - Collecting requirements
 
 
-# Collecting Use Cases 
+- Francois/Anne presentation in September
+
+
+# Collecting Use Cases
 
 ## From the Americas meeting
 - Table:
@@ -31,6 +34,11 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
     - what is the most important feature/quantity in this list?
 
 ## Additional Considerations
+
+- need to define standard interface
+    - interface: a way to interact (bi-directionally) with analysis disciplines that transfers data and triggers behaviors (function, gradient evaluations, etc.). The interface may facilitate instantiation, configuration, execution (linearization, Jacobians, etc.), cacheing, monitoring, etc.
+    - standardized interface: a canonical protocol/data abstraction that is compatible across diverse sets of data/disciplines. Ideally, a standardized interface is accepted by a critical mass of engineers and researchers.
+
 
 - 
 
