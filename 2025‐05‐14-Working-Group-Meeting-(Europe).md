@@ -36,11 +36,19 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 ## Additional Considerations
 
 - need to define standard interface
-    - interface: a way to interact (bi-directionally) with analysis disciplines that transfers data and triggers behaviors (function, gradient evaluations, etc.). The interface may facilitate instantiation, configuration, execution (linearization, Jacobians, etc.), cacheing, monitoring, etc.
+    - interface: a way to interact (bi-directionally) with analysis disciplines that transfers data and triggers behaviors (function, gradient evaluations, etc.). The interface may facilitate instantiation, configuration, execution (linearization, Jacobians, etc.), cacheing, monitoring, etc. The interface may be used by a framework to trigger/interact with an analysis discipline.
     - standardized interface: a canonical protocol/data abstraction that is compatible across diverse sets of data/disciplines. Ideally, a standardized interface is accepted by a critical mass of engineers and researchers.
 
 
-- 
+- Table:
+    - what protocols are you constrained from using (prohibitions)?
+    - what authentication technologies do you use? are any mandated by your org?
+    - what other types of data do you need to transfer/interact with?
+    - how do you deal with analysis/infrastructure failure?
+    - do you use encryption? is it mandated? what types do you use or are mandated?
+    - role-based access control?
+    - do you interact with external data? how?
+    - <does your use case use synchronous/asynchronous workflows?>
 
 
 # To Do
