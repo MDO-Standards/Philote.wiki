@@ -4,13 +4,9 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
 - Chris Lupp (AFRL)
 - Peter Rohl (General Atomics)
 - Tony De La Garza (Lockheed Martin)
-<- Darcy Allison (Anduril)
+- Darcy Allison (Anduril)
 - Sean Wakayama (Boeing)
-<- Kentaro Sugiyama (Northrop Grumman)
 - A. J. Field (CREATE-AV ADAPT)
-<- Joerg Gablonsky (Boeing)
-<- Eliot Arestin-Hariton (NASA)
-<- Juan Montorro (Lockheed Martin)
 
 
 # Agenda
@@ -39,10 +35,7 @@ Meeting scheduled for Tuesday, May 13, 2025 1600 EDT, via Teams.
     - what is the most important feature/quantity in this list?
 
 
-# Collecting Requirements
-
-- Based on the use cases, what requirements on an interface do you/your organization have?
-
 # To Do
 
-- reach out to framework/analysis vendors to participate in working group.
+- reach out to framework/analysis vendors to participate in working group
+- create use case survey
