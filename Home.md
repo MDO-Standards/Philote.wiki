@@ -14,3 +14,8 @@ Welcome to the MDO standards wiki!
 
 - [[May 13 Working Group Meeting (Americas)|2025‐05‐13 Working Group Meeting (Americas)]]
 - [[May 14 Working Group Meeting (Europe)|2025‐05‐14 Working Group Meeting (Europe)]]
+
+## June
+
+- [[June 10 Working Group Meeting (Americas)|2025‐06‐10 Working Group Meeting (Americas)]]
+- [[June 11 Working Group Meeting (Europe)|2025‐06‐11 Working Group Meeting (Europe)]]
