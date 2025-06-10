@@ -1,4 +1,4 @@
-Welcome to the MDO standards wiki!
+Welcome to the MDO standards wiki! This is where meeting notes of the working group will be stored as well as any other pertinent information.
 
 
 # Meetings
