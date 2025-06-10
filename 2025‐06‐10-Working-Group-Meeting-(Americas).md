@@ -8,6 +8,7 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 
 # Agenda
 
+- potential meetup at Aviation
 - Commercial framework and analysis vendors to include in working group
 - Joerg Gablonsky: Presentation on NASA/Boeing efforts.
 
