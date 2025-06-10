@@ -5,6 +5,8 @@ Welcome to the MDO standards wiki! This is where meeting notes of the working gr
 
 ## 2025
 
+Meetings have been scheduled to occur on every second Tuesday and Wednesday of a given month. Two meetings were created to mitigate scheduling conflicts and to navigate the large span of time zones represented. The Tuesday meeting was tentatively named the "Americas" meeting, while the Wednesday meeting became the "Europe" slot due to the their scheduled times favoring particular time zones. Meetings are held via Teams.
+
 ### April
 
 - [[April 08 Working Group Meeting (Americas)|2025‐04‐08 Working Group Meeting (Americas)]]
