@@ -4,7 +4,18 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 
 - Chris Lupp (AFRL)
 
-
+- Hollis Smith (AFRL)
+- Peter Rohl (General Atomics)
+- Madeline Miller (UDRI/AFRL/CREATE-AV
+- Joerg Gablonsky (Boeing)
+- AJ Field (Navy/CREATE-AV)
+- Anne Gazaix (IRT)
+- Juan Montoro (Lockheed Martin/Skunk Works)
+- Darcy Allison (Anduril)
+- Sean Wakayama (Boeing)
+- Rob Falck (NASA)
+- Tony De La Garza (Lockheed Martin/Skunk Works)
+- Kentaro Sugiyama (Northrop Grumman)
 
 # Agenda
 
@@ -12,7 +23,6 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 - ongoing work to fix up C++ Philote library
 - Commercial framework and analysis vendors to include in working group
 - Joerg Gablonsky: Presentation on NASA/Boeing efforts.
-
 
 # Commercial Vendors to be Contacted
 
@@ -22,7 +32,7 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 - Hexagon (Nastran)
 
 # Joerg Gablonsky Presentation
-
+- presented NASA/Boeing work and the standard evaluator
 
 # To Do
 
