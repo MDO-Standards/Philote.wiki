@@ -20,6 +20,7 @@ Meeting scheduled for Wednesday, June 11, 2025 1600 EDT, via Teams.
 - ESTECO (VOLTA, ModeFRONTIER, etc.)
 - Siemens/Altair/Omniquest (HEED, etc.)
 - Hexagon (Nastran)
+- Dassault Systemes (does anyone have a contact?)
 
 # Joerg Gablonsky Presentation
 
