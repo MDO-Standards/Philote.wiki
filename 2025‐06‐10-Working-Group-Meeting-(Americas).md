@@ -6,7 +6,7 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 
 - Hollis Smith (AFRL)
 - Peter Rohl (General Atomics)
-- Madeline Miller (UDRI/AFRL/CREATE-AV
+- Madeline Miller (UDRI/AFRL/CREATE-AV)
 - Joerg Gablonsky (Boeing)
 - AJ Field (Navy/CREATE-AV)
 - Anne Gazaix (IRT)
