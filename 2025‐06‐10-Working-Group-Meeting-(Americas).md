@@ -9,7 +9,7 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 - Madeline Miller (UDRI/AFRL/CREATE-AV)
 - Joerg Gablonsky (Boeing)
 - AJ Field (Navy/CREATE-AV)
-- Anne Gazaix (IRT)
+- Anne Gazaix (IRT Saint-Exupéry)
 - Juan Montoro (Lockheed Martin/Skunk Works)
 - Darcy Allison (Anduril)
 - Sean Wakayama (Boeing)
