@@ -9,8 +9,8 @@ Meeting scheduled for Tuesday, July 8, 2025 1600 EDT, via Teams.
 # Agenda
 
 - potential meetup at Aviation
-- ongoing work to fix up C++ Philote library
 - Commercial framework and analysis vendors to include in working group
+* anyone have additional contacts to include?
 - Mike Buonnano Presentation on MDO at Lockheed Martin Skunk Works
 
 
