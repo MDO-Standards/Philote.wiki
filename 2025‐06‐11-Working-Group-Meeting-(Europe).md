@@ -3,7 +3,9 @@ Meeting scheduled for Wednesday, June 11, 2025 1600 EDT, via Teams.
 # Attendance
 
 - Chris Lupp (AFRL)
-
+- Joerg Gablonsky (Boeing)
+- Francois Gallard (IRT Saint-Exupéry)
+- Jean-Christoph Giret (IRT Saint-Exupéry)
 
 
 # Agenda
