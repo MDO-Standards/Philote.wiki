@@ -3,7 +3,6 @@ Meeting scheduled for Tuesday, June 10, 2025 1600 EDT, via Teams.
 # Attendance
 
 - Chris Lupp (AFRL)
-
 - Hollis Smith (AFRL)
 - Peter Rohl (General Atomics)
 - Madeline Miller (UDRI/AFRL/CREATE-AV)
