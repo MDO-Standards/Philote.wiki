@@ -10,11 +10,11 @@ Meeting scheduled for Tuesday, July 8, 2025 1600 EDT, via Teams.
 
 - potential meetup at Aviation
 - Commercial framework and analysis vendors to include in working group
-* anyone have additional contacts to include?
-- Mike Buonnano Presentation on MDO at Lockheed Martin Skunk Works
+    - anyone have additional contacts to include?
+- Mike Buonanno Presentation on MDO at Lockheed Martin Skunk Works
 
 
-# Mike Buonnano Presentation
+# Mike Buonanno Presentation
 
 
 # To Do
