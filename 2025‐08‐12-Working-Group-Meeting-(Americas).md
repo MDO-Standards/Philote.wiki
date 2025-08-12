@@ -18,3 +18,4 @@ Meeting scheduled for Tuesday, August 12, 2025 1600 EDT, via Teams.
 # To Do
 
 - send out use case survey draft to WG (Chris L.)
+- vendor contacts (all)
