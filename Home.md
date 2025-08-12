@@ -26,3 +26,8 @@ Meetings have been scheduled to occur on every second Tuesday and Wednesday of a
 
 - [[June 8 Working Group Meeting (Americas)|2025‐07‐08 Working Group Meeting]]
 - (July only had one virtual working group meeting)
+
+### August
+
+- [[August 12 Working Group Meeting (Americas)|2025‐08‐12 Working Group Meeting (Americas)]]
+- [[August 13 Working Group Meeting (Europe)|2025‐08‐13 Working Group Meeting (Europe)]]
