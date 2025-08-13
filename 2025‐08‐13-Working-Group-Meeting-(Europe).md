@@ -3,7 +3,7 @@ Meeting scheduled for Wednesday, August 13, 2025 1000 EDT, via Teams.
 # Attendance
 
 - Chris Lupp (AFRL)
-- 
+- Jean-Christophe Giret (IRT Saint-Exupéry)
 
 
 # Agenda
