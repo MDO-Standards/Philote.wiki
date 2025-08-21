@@ -1,4 +1,4 @@
-Meeting scheduled for Tuesday, August 12, 2025 1600 EDT, via Teams.
+Meeting scheduled for Tuesday, September 9, 2025 1600 EDT, via Teams.
 
 # Attendance
 
