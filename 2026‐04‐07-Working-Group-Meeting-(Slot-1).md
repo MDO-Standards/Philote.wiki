@@ -13,6 +13,7 @@ Meeting scheduled for Tuesday, April 9, 2026 1600 EDT, via Teams.
 - Interface examples
     - Created an XFoil Discipline that calls the xfoil executable, handling information passing between Philote via file io.
     - Create an interface (Python) to OpenAeroStruct with a simple example.
+- MDO TC Teams instance. Can I send everyone's contact info to Ana to have you added to the MDO Teams?
 
 
 # To Do
