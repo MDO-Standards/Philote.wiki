@@ -32,11 +32,6 @@ Meetings have been scheduled to occur on every second Tuesday and Wednesday of a
 - [[August 12 Working Group Meeting (Americas)|2025‐08‐12 Working Group Meeting (Americas)]]
 - [[August 13 Working Group Meeting (Europe)|2025‐08‐13 Working Group Meeting (Europe)]]
 
-### September
-
-- [[September 9 Working Group Meeting (Americas)|2025‐09‐09 Working Group Meeting (Americas)]]
-- [[September 10 Working Group Meeting (Europe)|2025‐09‐10 Working Group Meeting (Europe)]]
-
 
 ## 2026
 
