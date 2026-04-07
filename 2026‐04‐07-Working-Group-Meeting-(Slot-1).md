@@ -18,6 +18,8 @@ Meeting scheduled for Tuesday, April 9, 2026 1600 EDT, via Teams.
 # To Do
 
 - Close and evaluate poll data (Chris)
+- Update documentation
+   - add references to PyPI for the python package/docs
 - Extend Philote API
     - file passing
     - job IDs, etc.
