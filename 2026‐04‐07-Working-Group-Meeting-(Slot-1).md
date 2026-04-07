@@ -16,9 +16,17 @@ Meeting scheduled for Tuesday, April 9, 2026 1600 EDT, via Teams.
 - MDO TC Teams instance. Can I send everyone's contact info to Ana to have you added to the MDO Teams?
 
 
+# Discussion
+
+- What about adding a DAKOTA example to help guide COTS development?
+- Reach out to DAKOTA team about inclusion in working group? (Joerg will reach out to contacts)
+- Example in modeFRONTIER?
+- TACS example coordinating with GA Tech
+
 # To Do
 
 - Close and evaluate poll data (Chris)
+- Push examples to PyPI
 - Update documentation
    - add references to PyPI for the python package/docs
 - Extend Philote API
