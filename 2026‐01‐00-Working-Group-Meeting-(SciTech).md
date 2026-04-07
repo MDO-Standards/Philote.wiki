@@ -1,4 +1,4 @@
-# Working Group Meeting at AIAA SciTech (Orlando, FL), held in person
+Working Group Meeting at AIAA SciTech (Orlando, FL), held in person
 
 - Held a meeting in the course of the SciTech Forum
 - Agreed to shift meeting schedule to once every two months
