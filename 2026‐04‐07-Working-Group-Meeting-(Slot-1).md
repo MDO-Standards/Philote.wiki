@@ -22,6 +22,7 @@ Meeting scheduled for Tuesday, April 9, 2026 1600 EDT, via Teams.
 - Reach out to DAKOTA team about inclusion in working group? (Joerg will reach out to contacts)
 - Example in modeFRONTIER?
 - TACS example coordinating with GA Tech
+- We may want to add a batch processing mode to reduce network latency for DOEs etc (e.g., surrogates)
 
 # To Do
 
