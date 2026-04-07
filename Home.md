@@ -35,14 +35,9 @@ Meetings have been scheduled to occur on every second Tuesday and Wednesday of a
 
 ## 2026
 
-### AIAA SciTech (Orlando, FL)
+### January
+- [[SciTech Working Group Meeting (in person)|2026‐01‐00 Working Group Meeting (SciTech)]]
 
-- Held a meeting in the course of the SciTech Forum
-- Agreed to shift meeting schedule to once every two months
-- Discussed example interfaces and problems
-- Chris L. volunteered to implement an XFoil interface using Philote
-- Alex C. volunteered to kick the tires/test this interface
-- A desire for an OpenAeroStruct Philote interface was expressed
 
 ### April
 
