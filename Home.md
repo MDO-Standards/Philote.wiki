@@ -43,3 +43,8 @@ Meetings have been scheduled to occur on every second Tuesday and Wednesday of a
 
 - [[April 7 Working Group Meeting (Slot 1)|2026‐04‐07 Working Group Meeting (Slot 1)]]
 - [[April 8 Working Group Meeting (Slot 2)|2026‐04‐08 Working Group Meeting (Slot 2)]]
+
+### June
+
+- [[June 2 Working Group Meeting (Slot 1)|2026‐06‐02 Working Group Meeting (Slot 1)]]
+- [[June 3 Working Group Meeting (Slot 2)|2026‐06‐03 Working Group Meeting (Slot 2)]]
