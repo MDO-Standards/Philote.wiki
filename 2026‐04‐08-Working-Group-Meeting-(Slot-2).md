@@ -1,8 +1,16 @@
 Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 
+
 # Attendance
 
 - Chris Lupp (AFRL)
+- Hollis Smith (AFRL)
+- Darshan Sarojini (Virginia Tech)
+- Jean-Christophe Giret (IRT Saint-Exupéry)
+- François Gallard (IRT Saint-Exupéry)
+- Alex Carrere (Boeing)
+- Tony De La Garza (Lockheed Martin)
+- Todd DePauw (Boeing)
 
 
 # Agenda
@@ -22,6 +30,13 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 - Example in modeFRONTIER?
 - TACS example coordinating with GA Tech
 - We may want to add a batch processing mode to reduce network latency for DOEs etc (e.g., surrogates)
+
+# Discussion
+
+- IRT has created a GEMSEO plugin for Philote and could share it along with examples
+- IRT is interested in how the OAS example works and increasing documentation about the OpenMDAO subproblem wrapper to help devs wrap their own subproblems
+- J.C. Giret offered to collaborate on the development of the file transfer API design -> will collaborate via Github Issues/Discussion
+
 
 # To Do
 
