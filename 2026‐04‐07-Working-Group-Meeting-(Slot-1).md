@@ -3,7 +3,13 @@ Meeting scheduled for Tuesday, April 9, 2026 1600 EDT, via Teams.
 # Attendance
 
 - Chris Lupp (AFRL)
-
+- Graeme Kennedy (Georgia Tech)
+- Roel Van De Velde (ESTECO)
+- Alexander Duggan (ESTECO)
+- Sean Wakayama (Boeing)
+- Joerg Gablonsky (Boeing)
+- Jason Krist (Siemens)
+- Peter Rohl (General Atomics)
 
 
 # Agenda
