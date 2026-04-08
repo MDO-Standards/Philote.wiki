@@ -1,4 +1,4 @@
-Meeting scheduled for Tuesday, April 9, 2026 1600 EDT, via Teams.
+Meeting scheduled for Tuesday, April 7, 2026 1600 EDT, via Teams.
 
 # Attendance
 
