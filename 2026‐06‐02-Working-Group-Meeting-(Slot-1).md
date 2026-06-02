@@ -40,13 +40,20 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 
 # Discussion
 
-- 
+- Joerg interested in being a part of the file passing discussion.
 
 
 # To Do
 
+- file passing meeting
 - Zephyr VLM example
 - Perseus (geometrically nonlinear aeroelastic framework) example
+- DAKOTA
+- Standard Evaluator/Philote interface (Joerg is working on it)
+   - Excel interface
+   - SMT surrogates interface
+- Block-Coordinate Descent with Philote (UCSD)
+- ESTECO/XFoil integration with Philote
 
 
 # Backlog (but planned)
