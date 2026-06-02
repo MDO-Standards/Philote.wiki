@@ -40,14 +40,14 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 
 # Discussion
 
-- IRT has created a GEMSEO plugin for Philote and could share it along with examples
-- IRT is interested in how the OAS example works and increasing documentation about the OpenMDAO subproblem wrapper to help devs wrap their own subproblems
-- J.C. Giret offered to collaborate on the development of the file transfer API design -> will collaborate via Github Issues/Discussion
+- 
 
 
 # To Do
 
-- Kanban project
+- Zephyr VLM example
+- Perseus (geometrically nonlinear aeroelastic framework) example
+
 
 # Backlog (but planned)
 
