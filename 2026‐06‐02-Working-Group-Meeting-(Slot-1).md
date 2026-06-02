@@ -35,6 +35,7 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
     - GEMSEO plugin repo (IRT)
 - Early poll takeaways
 - Philote examples
+- Some performance take-aways from OpenAeroStruct example.
 
 
 # Discussion
