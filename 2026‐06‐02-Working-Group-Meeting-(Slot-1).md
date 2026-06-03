@@ -4,8 +4,13 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 # Attendance
 
 - Chris Lupp (AFRL)
-- 
-
+- Peter Rohl (General Atomics)
+- John Hwang (UC San Diego)
+- Roel van de Velde (ESTECO)
+- Todd DePauw (Boeing)
+- Madeline Miller (UDRI/AFRL/CREATE-AV)
+- Joerg Gablonsky (Boeing)
+- Sean Wakayama (Boeing)
 
 # Agenda
 
