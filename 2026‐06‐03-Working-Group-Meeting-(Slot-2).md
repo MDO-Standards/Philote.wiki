@@ -40,9 +40,14 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 - Some performance take-aways from OpenAeroStruct example.
 
 
-# Discussion
+# Discussion Tuesday
 
 - Joerg interested in being a part of the file passing discussion.
+
+# Discussion
+
+- Chris will aim to meet with Jean-Christophe in June to discuss file passing features.
+- Chris will meet with Joerg separately due to time and timezone constraints.
 
 
 # To Do
