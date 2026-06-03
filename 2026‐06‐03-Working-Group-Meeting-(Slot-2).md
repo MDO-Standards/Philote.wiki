@@ -4,7 +4,9 @@ Meeting scheduled for Wednesday, April 8, 2026 1600 EDT, via Teams.
 # Attendance
 
 - Chris Lupp (AFRL)
-- 
+- Hollis Smith (AFRL)
+- Graeme Kennedy (Georgia Tech)
+- Jean-Christophe Giret (IRT Saint-Éxupery)
 
 
 # Agenda
