@@ -48,3 +48,12 @@ Meetings have been scheduled to occur on every second Tuesday and Wednesday of a
 
 - [[June 2 Working Group Meeting (Slot 1)|2026‐06‐02 Working Group Meeting (Slot 1)]]
 - [[June 3 Working Group Meeting (Slot 2)|2026‐06‐03 Working Group Meeting (Slot 2)]]
+
+### July
+
+- cancelled due to vacation season and unavailability of members
+
+### September
+
+- [[September 22 Working Group Meeting (Slot 1)|2026‐09‐22 Working Group Meeting (Slot 1)]]
+- [[September 23 Working Group Meeting (Slot 2)|2026‐09‐23 Working Group Meeting (Slot 2)]]
