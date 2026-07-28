@@ -18,16 +18,14 @@ Meeting scheduled for Tuesday, September 22, 2026 1600 EDT, via Teams.
     - Update documentation
        - add references to PyPI for the python package/docs
     - Extend Philote API
-        - dynamic variable sizing
-           - done. released on main for Philote-MDO, Philote-Python, and Philote-Cpp
-        - discrete variables
-           - done. released on main for Philote-MDO, Philote-Python, and Philote-Cpp
         - file passing
-           - researched. needs some discussion within the group.
+           - 
         - job IDs, etc.
            - tbd
         - non-streaming calls
-           - tbd
+           - implemented a unary api
+        - significant performance gains for the Python library by optimizing encode/decode
+           - enabled by unary work
         - stateless api
            - tbd
     - DAKOTA reach-out (Joerg)
