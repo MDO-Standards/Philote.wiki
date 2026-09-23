@@ -3,8 +3,18 @@ Meeting scheduled for Tuesday, September 22, 2026 1600 EDT, via Teams.
 
 # Attendance
 
-- 
-- 
+- Christopher Lupp (AFRL)
+- Graeme Kennedy (Georgia Tech)
+- Roel van de Velde (ESTECO)
+- Peter Rohl (General Atomics)
+- Nick Orndorff (UC San Diego)
+- François Gallard (IRT Saint-Exupéry)
+- Joerg Gablonsky (Boeing)
+- Sean Wakayama (Boeing)
+- Alex Carrere (Boeing)
+- Todd DePauw (Boeing)
+- AJ Field (NAVAIR, CREATE-AV ADAPT)
+
 
 # Agenda
 
@@ -31,7 +41,8 @@ Meeting scheduled for Tuesday, September 22, 2026 1600 EDT, via Teams.
 
 # Discussion
 
-- 
+- Will have a meeting at SciTech. Alex Carrere reserved a room for us to meet in Orlando.
+- Need to review unary benchmarks for use cases with large numbers of scalar variables to see if the extra API is worth it.
 
 
 # To Do
